@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>secondland — продай лишнее, купи лучшее</title>
+<meta name="description" content="Telegram-канал, где люди продают и покупают одежду по сниженным ценам.">
+<meta property="og:title" content="secondland — продай лишнее, купи лучшее">
+<meta property="og:image" content="landing.png">
+<style>
+  :root{--lime:208,255,58}
+  html,body{margin:0;height:100%;background:#0e0e10}
+  body{display:flex;justify-content:center;align-items:center;overflow:hidden}
+
+  /* Макет 1080x1920, все размеры кнопок считаются от его ширины */
+  .page{
+    position:relative;
+    width:min(100vw, calc(100dvh * 1080 / 1920));
+    aspect-ratio:1080 / 1920;
+    container-type:inline-size;
+  }
+  .page img{position:absolute;inset:0;width:100%;height:100%;display:block;user-select:none;-webkit-user-drag:none}
+
+  /* Кликабельные зоны поверх картинки: только кнопки и карточки */
+  .hit{
+    position:absolute;
+    display:block;
+    border-radius:var(--r);
+    -webkit-tap-highlight-color:transparent;
+    outline:none;
+    transition:background .2s, box-shadow .2s, transform .2s;
+  }
+  .hit:hover,.hit:focus-visible{
+    background:rgba(255,255,255,.10);
+    box-shadow:0 0 0 .4cqw rgba(var(--lime),.9), 0 0 5cqw rgba(var(--lime),.45);
+    transform:scale(1.015);
+  }
+  .hit:active{transform:scale(.99);background:rgba(255,255,255,.18)}
+
+  /* Продавай / Покупай */
+  .sell{left:7.407%;top:55.729%;width:41.204%;height:21.875%;--r:4.074cqw}
+  .buy {left:51.389%;top:55.729%;width:41.204%;height:21.875%;--r:4.074cqw}
+  /* Главная кнопка */
+  .cta {left:7.407%;top:81.25%;width:85.185%;height:8.854%;--r:7.9cqw;
+        animation:pulse 2.6s ease-in-out infinite}
+  @keyframes pulse{
+    0%,100%{box-shadow:0 0 0 0 rgba(var(--lime),0)}
+    50%{box-shadow:0 0 0 0 rgba(var(--lime),0), 0 0 4cqw rgba(var(--lime),.35)}
+  }
+  .cta:hover,.cta:focus-visible{animation:none}
+  @media (prefers-reduced-motion:reduce){.cta{animation:none}.hit{transition:none}}
+</style>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '2370490253687900');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=2370490253687900&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+</head>
+<body>
+  <main class="page">
+    <img src="landing.png" alt="secondland — продай лишнее, купи лучшее. Telegram-канал, где люди продают и покупают одежду по сниженным ценам." draggable="false">
+
+    <a class="hit sell" href="https://t.me/+RP20dSyS5QxkY2My" aria-label="Продавай свои вещи — перейти в Telegram-канал"></a>
+    <a class="hit buy"  href="https://t.me/+RP20dSyS5QxkY2My" aria-label="Находи вещи дешевле — перейти в Telegram-канал"></a>
+    <a class="hit cta"  href="https://t.me/+RP20dSyS5QxkY2My" aria-label="Перейти в Telegram-канал"></a>
+  </main>
+  <script>
+    // Событие Lead при клике на любую кнопку перехода в Telegram
+    document.querySelectorAll('a.hit').forEach(function(a){
+      a.addEventListener('click',function(){
+        try{ fbq('track','Lead'); }catch(e){}
+      });
+    });
+  </script>
+</body>
+</html>

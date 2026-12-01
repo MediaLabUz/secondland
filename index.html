@@ -76,11 +76,15 @@ src="https://www.facebook.com/tr?id=2370490253687900&ev=PageView&noscript=1"
     <a class="hit buy"  href="https://t.me/+RP20dSyS5QxkY2My" aria-label="Находи вещи дешевле — перейти в Telegram-канал"></a>
     <a class="hit cta"  href="https://t.me/+RP20dSyS5QxkY2My" aria-label="Перейти в Telegram-канал"></a>
   </main>
-  <script>
-    // Событие Lead при клике на любую кнопку перехода в Telegram
+    <script>
+    // Lead при клике на любую кнопку: сначала отправляем событие, потом открываем Telegram
     document.querySelectorAll('a.hit').forEach(function(a){
-      a.addEventListener('click',function(){
-        try{ fbq('track','Lead'); }catch(e){}
+      a.addEventListener('click',function(e){
+        e.preventDefault();
+        var url=a.href, done=false;
+        function go(){ if(done) return; done=true; window.location.href=url; }
+        try{ fbq('track','Lead'); }catch(err){}
+        setTimeout(go,350);
       });
     });
   </script>

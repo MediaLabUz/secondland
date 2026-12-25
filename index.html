@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>secondhand — в вашем шкафу лежат деньги</title>
+<meta name="claude:search" content="Лендинг телеграм-канала secondhand для Узбекистана: продажа неношеной одежды и покупка вещей по выгодной цене. Бордовая страница с золотом, калькулятор «сколько денег лежит в шкафу», постоянная кнопка перехода в канал.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,700;1,500;1,700&family=Rubik:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#4a1322;--bg2:#3b0f1b;--gold:#d6b26a;--gold2:#f2d594;--cream:#f3e8d0;--ink:#2a0e16;--line:rgba(214,178,106,.3);
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:dark}
+html{background:var(--bg);overflow-x:hidden;max-width:100%;touch-action:pan-y;scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--cream);font:400 17px/1.6 Rubik,system-ui,sans-serif;overflow-x:hidden;position:relative;max-width:100%;touch-action:pan-y;padding-bottom:96px}
+h1,h2,h3{font-family:Lora,Georgia,serif;font-weight:700;margin:0;line-height:1.1}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold2);outline-offset:3px}
+.wrap{max-width:960px;margin:0 auto;padding:60px 22px}
+.eyebrow{font:500 13px Rubik;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin:0 0 18px}
+
+.hero{text-align:center;padding-top:40px;background:radial-gradient(700px 380px at 50% 0,rgba(214,178,106,.22),transparent 70%)}
+.hang{width:110px;color:var(--gold);display:block;margin:0 auto 14px;transform-origin:50% 12%;animation:sway 3.6s ease-in-out infinite}
+@keyframes sway{0%,100%{transform:rotate(-7deg)}50%{transform:rotate(7deg)}}
+h1{font-size:clamp(42px,12.5vw,98px);letter-spacing:-.02em}
+h1 em{display:block;color:var(--gold2);font-style:italic}
+.sub{max-width:34ch;margin:24px auto 32px;font-size:clamp(18px,4vw,23px);opacity:.92}
+.cta{position:relative;display:inline-block;overflow:hidden;background:linear-gradient(135deg,var(--gold2),var(--gold));color:var(--ink);font:500 clamp(18px,4.6vw,22px) Rubik;text-decoration:none;padding:20px 38px;border-radius:999px;box-shadow:0 10px 40px rgba(214,178,106,.35);transition:transform .15s}
+.cta::after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg);animation:shine 3.2s ease-in-out infinite}
+@keyframes shine{0%,55%{left:-60%}100%{left:130%}}
+.cta:hover{transform:translateY(-3px) scale(1.02)}
+.micro{margin:14px 0 0;font-size:14px;opacity:.7}
+
+.belt{background:var(--gold);color:var(--ink);overflow:hidden;white-space:nowrap;transform:rotate(-1.4deg);margin:10px -12px}
+.belt div{display:inline-block;padding:13px 0;font:700 20px Lora,serif;letter-spacing:.06em;animation:run 30s linear infinite}
+@keyframes run{to{transform:translateX(-50%)}}
+
+h2{font-size:clamp(28px,7vw,48px);text-align:center;margin-bottom:12px}
+.lead{text-align:center;max-width:44ch;margin:0 auto 30px;opacity:.85}
+
+.calc{max-width:640px;margin:0 auto;background:var(--bg2);border:1px solid var(--line);border-radius:20px;padding:28px 22px;box-shadow:0 20px 60px rgba(0,0,0,.35)}
+.calc label,.calc .lab{display:flex;justify-content:space-between;font-weight:500;margin-bottom:10px}
+.calc output{color:var(--gold2);font:700 22px Lora,serif}
+input[type=range]{width:100%;accent-color:var(--gold);height:34px;margin:0 0 20px}
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:26px}
+.chip{flex:1;min-width:90px;font:500 16px Rubik;background:transparent;color:var(--cream);border:1px solid var(--line);border-radius:12px;padding:12px 8px;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--gold);color:var(--ink);border-color:var(--gold)}
+.res{text-align:center;border-top:1px solid var(--line);padding-top:22px}
+.res p{margin:0;opacity:.8}
+.big{display:block;font:700 clamp(38px,11vw,62px)/1.1 Lora,serif;color:var(--gold2);margin:6px 0}
+.res small{display:block;font-size:13px;opacity:.6;margin:6px 0 20px}
+
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.card{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:24px}
+.card .n{font:700 40px/1 Lora,serif;color:var(--gold);margin-bottom:8px}
+.card h3{font-size:21px;margin-bottom:6px}
+.card p{margin:0;opacity:.85}
+
+details{border-top:1px solid var(--line);padding:18px 0}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font:500 19px Lora,serif;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--gold);font-size:26px;line-height:1}
+details[open] summary::after{content:"–"}
+details p{margin:12px 0 0;opacity:.88;max-width:60ch}
+
+.end{text-align:center;background:var(--bg2);border-top:1px solid var(--line)}
+.end p{max-width:34ch;margin:0 auto 28px;opacity:.9}
+footer{text-align:center;padding:24px 22px;font-size:14px;opacity:.55}
+
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:20;padding:12px 16px calc(12px + env(safe-area-inset-bottom,0px));background:rgba(42,14,22,.94);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-top:1px solid var(--line);display:flex;align-items:center;justify-content:center;gap:16px}
+.bar span{font:italic 500 17px Lora,serif;color:var(--gold2)}
+.bar .cta{padding:14px 26px;font-size:17px;box-shadow:none}
+@media (max-width:560px){.bar span{display:none}.bar .cta{width:100%;text-align:center}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hang,.belt div,.cta::after{animation:none}.cta{transition:none}}
+</style>
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','2370490253687900');
+fbq('track','PageView');
+</script>
+</head>
+<body>
+<main>
+<section class="wrap hero">
+  <svg class="hang" viewBox="0 0 200 130" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"><path d="M100 50V40a13 13 0 1 0-13-13"/><path d="M100 50L22 102H178Z"/></g></svg>
+  <p class="eyebrow">Telegram-канал · Узбекистан</p>
+  <h1>В вашем шкафу лежат <em>деньги.</em></h1>
+  <p class="sub">Продайте вещи, которые не носите. Найдите хорошие по цене ниже магазинной. Всё в одном канале.</p>
+  <a class="cta" data-cta href="https://t.me/+Ioe5AGambxc5MDE6" target="_blank" rel="noopener">Перейти в канал →</a>
+  <p class="micro">Вступление бесплатно · откроется Telegram</p>
+</section>
+
+<div class="belt" aria-hidden="true"><div>ПРОДАЙТЕ ✦ КУПИТЕ ✦ ОСВОБОДИТЕ ШКАФ ✦ ВТОРАЯ ЖИЗНЬ ВЕЩЕЙ ✦ ПРОДАЙТЕ ✦ КУПИТЕ ✦ ОСВОБОДИТЕ ШКАФ ✦ ВТОРАЯ ЖИЗНЬ ВЕЩЕЙ ✦ ПРОДАЙТЕ ✦ КУПИТЕ ✦ ОСВОБОДИТЕ ШКАФ ✦ ВТОРАЯ ЖИЗНЬ ВЕЩЕЙ ✦ ПРОДАЙТЕ ✦ КУПИТЕ ✦ ОСВОБОДИТЕ ШКАФ ✦ ВТОРАЯ ЖИЗНЬ ВЕЩЕЙ ✦ </div></div>
+
+<section class="wrap">
+  <h2>Сколько лежит у вас в шкафу?</h2>
+  <p class="lead">Передвиньте ползунок и посмотрите, сколько можно выручить за вещи, которые вы не носите.</p>
+  <div class="calc">
+    <label for="n">Вещей без дела <output id="nv">8</output></label>
+    <input id="n" type="range" min="1" max="30" value="8">
+    <div class="lab">Средняя цена новой вещи, сум</div>
+    <div class="chips" id="chips">
+      <button class="chip" type="button" data-p="100000" aria-pressed="false">100 000</button>
+      <button class="chip" type="button" data-p="200000" aria-pressed="true">200 000</button>
+      <button class="chip" type="button" data-p="400000" aria-pressed="false">400 000</button>
+    </div>
+    <div class="res">
+      <p>Ориентировочно можно выручить</p>
+      <span class="big" id="out" aria-live="polite">640 000 сум</span>
+      <small>Расчёт примерный: вещи в хорошем состоянии обычно продаются примерно за 40% от цены новой.</small>
+      <a class="cta" data-cta href="https://t.me/+Ioe5AGambxc5MDE6" target="_blank" rel="noopener">Продать свои вещи →</a>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" style="padding-top:0">
+  <h2>Как это работает</h2>
+  <p class="lead">Три шага, и вещь уже в канале.</p>
+  <div class="grid">
+    <div class="card"><div class="n">1</div><h3>Вступите в канал</h3><p>Нажмите кнопку, и Telegram откроет канал secondhand.</p></div>
+    <div class="card"><div class="n">2</div><h3>Разместите вещь</h3><p>Фото, размер, цена и город. Этого достаточно.</p></div>
+    <div class="card"><div class="n">3</div><h3>Получите покупателя</h3><p>Заинтересованные люди напишут вам напрямую.</p></div>
+  </div>
+</section>
+
+<section class="wrap" style="padding-top:0;max-width:760px">
+  <h2>Полезно знать</h2>
+  <details><summary>Нужно ли что-то устанавливать?</summary><p>Нужен только Telegram. Нажмите кнопку, и канал откроется сам.</p></details>
+  <details><summary>Как сфотографировать вещь?</summary><p>Снимайте при дневном свете на нейтральном фоне. Покажите вещь целиком, бирку с размером и дефекты, если они есть: так покупатели доверяют больше.</p></details>
+  <details><summary>Как выбрать цену?</summary><p>Ориентируйтесь на цену в магазине: вещь в хорошем состоянии обычно стоит заметно дешевле новой. Посмотрите, за сколько продают похожее.</p></details>
+</section>
+
+<section class="wrap end">
+  <h2>Каждый день вещи лежат без дела</h2>
+  <p>Чем раньше вы разместите вещь, тем раньше найдёте покупателя.</p>
+  <a class="cta" data-cta href="https://t.me/+Ioe5AGambxc5MDE6" target="_blank" rel="noopener">Присоединиться к каналу →</a>
+</section>
+</main>
+<footer>© secondhand · Узбекистан</footer>
+
+<div class="bar"><span>secondhand · продайте и купите</span><a class="cta" data-cta href="https://t.me/+Ioe5AGambxc5MDE6" target="_blank" rel="noopener">Перейти в канал →</a></div>
+
+<script>
+(function(){
+  var n=document.getElementById('n'),nv=document.getElementById('nv'),out=document.getElementById('out'),chips=document.querySelectorAll('.chip');
+  var price=200000,shown=0,raf;
+  var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function fmt(v){return String(v).replace(/\B(?=(\d{3})+(?!\d))/g,'\u00a0')+'\u00a0сум'}
+  function target(){return Math.round(n.value*price*0.4/10000)*10000}
+  function paint(){
+    var to=target();nv.textContent=n.value;
+    cancelAnimationFrame(raf);
+    if(reduce){shown=to;out.textContent=fmt(to);return}
+    var from=shown,t0=null;
+    (function step(t){if(!t0)t0=t;var k=Math.min((t-t0)/450,1);shown=Math.round(from+(to-from)*k);out.textContent=fmt(shown);if(k<1)raf=requestAnimationFrame(step)})(performance.now());
+  }
+  n.addEventListener('input',paint);
+  chips.forEach(function(c){c.addEventListener('click',function(){
+    chips.forEach(function(x){x.setAttribute('aria-pressed','false')});
+    c.setAttribute('aria-pressed','true');price=+c.dataset.p;paint();
+  })});
+  shown=target();out.textContent=fmt(shown);
+
+  var KEY='sh_lead_sent',TTL=24*60*60*1000,sent=false;
+  function already(){
+    if(sent)return true;
+    try{var t=parseInt(localStorage.getItem(KEY),10);if(t&&Date.now()-t<TTL)return true}catch(e){}
+    return false;
+  }
+  document.querySelectorAll('[data-cta]').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(already())return;
+      sent=true;
+      try{localStorage.setItem(KEY,String(Date.now()))}catch(e){}
+      if(window.fbq)fbq('track','Lead');
+    });
+  });
+})();
+</script>
+</body>
+</html>
